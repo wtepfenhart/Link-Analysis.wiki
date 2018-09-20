@@ -6,7 +6,7 @@ Link-Analysis is a project for data mining Wikipedia for relationships between p
 
 Two of our applications, Six Degree Search and Element Scraper, aid in the retrieval and parsing of Wikipedia articles into paragraphs, which are then analyzed by the CoreNLP.  We are currently constructing applications that parse the output files of the CoreNLP and prepare CSV files that can be used to import data into Neo4j.
 
-The CoreNLP provides XML output to text files that it analyzes; we run the XML files through our program XML-to-CSV.  This program parses the data provided by the CoreNLP and formats aspects of it into a CSV file, which can then be used to import nodes and relationships into Neo4j.  Currently, our program can parse and combine tokens that the CoreNLP NER annotator flagged as a "named entity" (i.e. proper nouns that are classified as a PERSON, ORGANIZATION, or LOCATION).  We are working on providing functions that can build relationships between these named entities.
+The CoreNLP provides XML output to the text files that it analyzes; we run the XML files through our program XML-to-CSV.  This program parses the data provided by the CoreNLP and formats aspects of it into a CSV file, which can then be used to import nodes and relationships into Neo4j.  Currently, our program can parse and combine tokens that the CoreNLP NER annotator flagged as a "named entity" (i.e. proper nouns that are classified as a PERSON, ORGANIZATION, or LOCATION).  From the flagged groups of tokens we make three separate CSV files, one for each entity classification, which are properly formatted to be imported as nodes in Neo4j.  We are working on providing functions that can build relationships between these named entities.
 
 # Requirements
 
@@ -27,7 +27,7 @@ This project requires three open-source applications to run--XOWA, The Stanford 
 
 [Git Repository](https://github.com/neo4j)
 
-
+# Instructions
 
 
 
