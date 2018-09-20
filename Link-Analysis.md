@@ -29,5 +29,8 @@ This project requires three open-source applications to run--XOWA, The Stanford 
 
 # Instructions
 
+Clone this repository into a new folder (we called ours Research, so we will now refer to any content from our repository as Research/Link-Analysis).  For ease of use, we will assume that all required software is saved into the Research folder in appropriate sub-directories.  For example, we assume that all content from the XOWA download is in the folder /Research/XOWA, content from the CoreNLP is in the folder Research/CoreNLP, etc. etc.
+
+After you have installed all the required software follow the instructions to 
 
 
