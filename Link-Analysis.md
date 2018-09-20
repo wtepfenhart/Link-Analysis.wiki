@@ -31,6 +31,6 @@ This project requires three open-source applications to run--XOWA, The Stanford 
 
 Clone this repository into a new folder (we called ours Research, so we will now refer to any content from our repository as Research/Link-Analysis).  For ease of use, we will assume that all required software is also saved into the Research folder in appropriate sub-directories.  For example, we assume that all content from the XOWA download is in the folder Research/XOWA, content from the CoreNLP is in the folder Research/CoreNLP, etc. etc.
 
-After you have installed all the required software follow the instructions to download English Wikipedia through the XOWA app.  We only require the articles to be downloaded, not the images.
+After you have installed all the required software follow the [instructions](http://xowa.org/home/wiki/App/Import/English_Wikipedia.html) to download English Wikipedia through the XOWA app.  We only require the articles to be downloaded, not the images.
 
-
+Once the English Wikipedia is installed run XOWA in server mode.
