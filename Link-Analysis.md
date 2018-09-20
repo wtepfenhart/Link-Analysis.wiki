@@ -34,4 +34,16 @@ Clone this repository into a new folder (we called ours Research, so we will now
 After you have installed all the required software follow the [instructions](http://xowa.org/home/wiki/App/Import/English_Wikipedia.html) to download English Wikipedia through the XOWA app.  We only require the articles to be downloaded, not the images.
 
 Once the English Wikipedia is installed run XOWA in server mode.  This is done with the following command: 
+
 `java -jar xowa_linux_64.jar --app_mode http_server`
+
+XOWA can be launched in server mode in Mac and Windows environments as well, although the name of the JAR file the user runs should be changed accordingly.  Additionally, it is useful to note that server mode can be launched with a different http port. This is done by adding an additional tag.
+
+`java -jar xowa_linux_64.jar --app_mode http_server --http_server_port 8008`
+
+While XOWA server mode is running, launch a new terminal window and navigate to Research/Link-Analysis.  Create a new text file with a comma separated list of people, places, organizations, and events that you would like to retrieve Wikipedia articles for.  Save the file as input.txt and run the following command:
+
+`java -jar SixDegSearch/SixDegSearch.jar --file input.txt`
+
+This will produce an output file, which by default will be placed in the current directory and called search_results.txt.  You can specify the path of the output and name with the --output tag.
+
