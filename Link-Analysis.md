@@ -10,7 +10,7 @@ The CoreNLP provides XML output to the text files that it analyzes; we run the X
 
 # Requirements
 
-This project requires three open-source applications to run--XOWA, The Stanford CoreNLP, and Neo4j.  Both applications are available for Windows, Linux, and Mac OS X, although the authors of this project use the Linux compatible distributions and Bash scripts for certain tasks.  Finally, Java 8+ is required to run both our applications and the open source software. Links to the download pages and Git repositories are provided below:
+This project requires three open-source applications to run--XOWA, The Stanford CoreNLP, and Neo4j.  All three applications are available for Windows, Linux, and Mac OS X, although the authors of this project use the Linux compatible distributions and Bash scripts for certain tasks.  Finally, Java 8+ is required to run both our applications and the open source software. Links to the download pages and Git repositories are provided below:
 
 ### XOWA
 [Download](http://xowa.org/home/wiki/Help/Download_XOWA.html)
@@ -33,4 +33,5 @@ Clone this repository into a new folder (we called ours Research, so we will now
 
 After you have installed all the required software follow the [instructions](http://xowa.org/home/wiki/App/Import/English_Wikipedia.html) to download English Wikipedia through the XOWA app.  We only require the articles to be downloaded, not the images.
 
-Once the English Wikipedia is installed run XOWA in server mode.
+Once the English Wikipedia is installed run XOWA in server mode.  This is done with the following command: 
+`java -jar xowa_linux_64.jar --app_mode http_server`
