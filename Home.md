@@ -4,6 +4,8 @@ Welcome to the Link-Analysis wiki!
 
 Link-Analysis is a project is for data mining Wikipedia for relationships between people, locations, events, and organizations.  In our research we utilize several open sources applications.  We use XOWA to download and retrieve articles from Wikipedia.  Two of our applications, Six Degree Search and Element Scraper aid in the retrieval and parsing of Wikipedia articles into paragraphs which are then analyzed by the CoreNLP.
 
+Once the CoreNLP provides the XML output to the analyzed text, we run the XML files through our program XML-to-CSV.  This program analyzes the data provided by the CoreNLP and formats aspects of it into a CSV file, which can then be used to import nodes into Neo4j.  Currently, our program can parse and combine tokens that the CoreNLP NER annotator flagged as a "named entity" (i.e. proper nouns that are classified as a PERSON, ORGANIZATION, or LOCATION).
+
 # Requirements
 
 This project requires three open-source applications to run--XOWA, The Stanford CoreNLP, and Neo4j.  Both applications are available for Windows, Linux, and Mac OS X, although the authors of this project use the Linux compatible distributions and Bash scripts for certain tasks.  Finally, Java 8+ is required to run both our applications and the open source software. Links to the download pages and Git repositories are provided below:
