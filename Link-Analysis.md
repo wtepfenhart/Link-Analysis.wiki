@@ -45,5 +45,7 @@ While XOWA server mode is running, launch a new terminal window and navigate to 
 
 `java -jar SixDegSearch/SixDegSearch.jar --file input.txt`
 
-This will produce an output file, which by default will be placed in the current directory and called search_results.txt.  You can specify the path of the output and name with the --output tag.
+Note: there is not default input file.  If you do not specify the input with the `--file` tag you will be prompted for the input file on the command line.  
+
+The program will produce an output file, which by default will be placed in the current directory and called search_results.txt.  You can specify the path of the output and name with the `--output` tag.  Additional tags can be found using the `--help` tag.
 
