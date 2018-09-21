@@ -1,4 +1,4 @@
-Welcome to the Link-Analysis wiki!
+Welcome to the Link-Analysis wiki!  NOTE THIS WIKI AND THE CODING PROJECT IT DESCRIBES ARE STILL UNDER DEVELOPMENT
 
 # Overview
 
