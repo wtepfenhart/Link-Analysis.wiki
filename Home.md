@@ -6,7 +6,9 @@ We've had a number of students contribute to this project over the years. Some h
 
 ## 2016 Contributors and Contributions
 ### Contributors
+* Mary Menges
 ### Contributions
+1. Mary helped set up some of the very earliest work on this project including writing the scripts for passing the outputs of the element scraper into Stanford CoreNLP. 
 
 ## 2017 Contributors and Contributions
 ### Contributors
