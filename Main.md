@@ -4,24 +4,20 @@ We've had a number of students contribute to this project over the years. Some h
 
 # Wall of Fame
 
-## 2016 Contributions and Contributors
-
+## 2016 Contributors and Contributions
 ### Contributors
 ### Contributions
 
-## 2017 Contributions and Contributors
-
+## 2017 Contributors and Contributions
 ### Contributors
 * Mary Menges
 * Todd Qualiano 
-
 ### Contributions
 1. Mary wrote the program that encapsulates the 6 degrees of freedom to expand the query space from a given person to all those who are mentioned in conjunction with them.
 2. Todd wrote a program to transform the output of the Standford Core NLP from JSON to CSV that could be imported by various databases.
 3. Micheal what is required to import data from Stanford CoreNLP into Neo4j.
 
-## 2018 Contributions and Contributors
-
+## 2018 Contributors and Contributions
 ### Contributors
 * Todd Qualiano 
 * KerryAnn DeMeester
