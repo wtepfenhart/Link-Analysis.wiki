@@ -13,7 +13,6 @@ We've had a number of students contribute to this project over the years. Some h
 ## 2017 Contributors and Contributions
 ### Contributors
 * Mary Menges
-* Todd Qualiano
 * Michael Sagan
 ### Contributions
 1. Mary wrote the program that encapsulates the 6 degrees of freedom to expand the query space from a given person to all those who are mentioned in conjunction with them.
