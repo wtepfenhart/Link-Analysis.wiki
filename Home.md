@@ -6,8 +6,10 @@ We've had a number of students contribute to this project over the years. Some h
 
 ## 2016 Contributors and Contributions
 ### Contributors
+* Yi Wang
 * Mary Menges
 ### Contributions
+1. Yi wrote the element scraper that extracts the content of a Wikipage into individual paragraphs for later processing.
 1. Mary helped set up some of the very earliest work on this project including writing the scripts for passing the outputs of the element scraper into Stanford CoreNLP. 
 
 ## 2017 Contributors and Contributions
@@ -16,7 +18,6 @@ We've had a number of students contribute to this project over the years. Some h
 * Michael Sagan
 ### Contributions
 1. Mary wrote the program that encapsulates the 6 degrees of freedom to expand the query space from a given person to all those who are mentioned in conjunction with them.
-
 
 ## 2018 Contributors and Contributions
 ### Contributors
