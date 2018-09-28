@@ -6,24 +6,24 @@ We've had a number of students contribute to this project over the years. Some h
 
 ## 2016 Contributors and Contributions
 ### Contributors
-* Yi Wang
-* Mary Menges
+* Yi Wang (MS CS 2016)
+* Mary Menges (MS SE 2017)
 ### Contributions
 1. Yi wrote the element scraper that extracts the content of a Wikipage into individual paragraphs for later processing.
 1. Mary helped set up some of the very earliest work on this project including writing the scripts for passing the outputs of the element scraper into Stanford CoreNLP. 
 
 ## 2017 Contributors and Contributions
 ### Contributors
-* Mary Menges
-* Michael Sagan
+* Mary Menges (MS SE 2017)
+* Michael Sagan (MS SE 2018)
 ### Contributions
 1. Mary wrote the program that encapsulates the 6 degrees of freedom to expand the query space from a given person to all those who are mentioned in conjunction with them.
 
 ## 2018 Contributors and Contributions
 ### Contributors
-* Todd Qualiano 
-* KerryAnn DeMeester
-* Micheal Sagan
+* Todd Qualiano (MS SE 2019)
+* KerryAnn DeMeester (MS SE 2019)
+* Micheal Sagan (MS SE 2018)
 ### Contributions
 1. Todd wrote a program to transform the output of the Stanford Core NLP from XML to CSV and has begun to reorganize all of the myriad bits and pieces of code that have generated over the years.
 2. KerryAnn is working on getting the data extracted from Wikipedia into the graph database, Neo4j.
