@@ -37,8 +37,8 @@ While XOWA server mode is running, launch a new terminal window and navigate to 
 
 `java -jar SixDegSearch/SixDegSearch.jar --file input.txt`
 
-Note: there is not default input file.  If you do not specify the input with the `--file` tag you will be prompted for the input file on the command line.  
+Note: there is not default input or output file names.  If you do not specify the input with the `--file` tag you will be prompted for the input file on the command line. Similarly, if you do not specify the output with the `--output` tag you will be prompted for the path of the output file.  If the path to the output file does not exist currently, one will be created.  We recommend calling this output file `search_results.txt`.
 
-The program will produce an output file, which by default will be placed in the current directory and called search_results.txt.  You can specify the path of the output and name with the `--output` tag followed by the argument.  By default our program will listen to localhost 8080; a user can change this with the `--http_server_port` tag as shown above with the `xowa_linux_64.jar`. Additional tags can be found using the `--help` tag.
+By default our program will listen to localhost 8080; a user can change this with the `--http_server_port` tag as shown above with the `xowa_linux_64.jar`. Also, you can specify a different wiki to search, assuming that you have the Wiki downloaded through XOWA, with the `--wiki` tag.  Our program is currently only working for articles in English.
 
 The output file of the `SixDegSearch.jar` will be used as the input file for the next program, the Element Scraper.
