@@ -1,4 +1,4 @@
-Welcome to the Link Analysis project. It's a simple little project to extract information from a Wiki. In fact, the intent is to extract who, what, when, where, why, and how information from it -- placing people at places and events. 
+Welcome to the Link Analysis project. It's a simple little project to extract information from Wikipedia. In fact, the intent is to extract who, what, when, where, why, and how information from it -- placing people at places and events. One goal is to create a world map with a date control to give a view of what was happening where in the world, such as having a little pin show up on a map of the world which lets one know that George Washington gave his Second Inaugural Speech at this location. Maybe one wants to know the answer to the question, did Benjamin Franklin know Marie Antoinette?
 
 We've had a number of students contribute to this project over the years. Some have contributed more than others, but the contributions of all are appreciated. 
 
