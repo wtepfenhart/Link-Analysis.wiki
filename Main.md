@@ -4,21 +4,28 @@ We've had a number of students contribute to this project over the years. Some h
 
 # Wall of Fame
 
-##2016 Contributions and Contributors
+## 2016 Contributions and Contributors
 
-###Contributors
+### Contributors
+* Mary 
+### Contributions
+1. Mary wrote the program that encapsulates the 6 degrees of freedom to expand the query space from a given person to all those who are mentioned in conjunction with them.
+2. 
+## 2017 Contributions and Contributors
 
-###Contributions
+### Contributors
+* Todd Qualiano 
+* Micheal Sagan
 
-##2017 Contributions and Contributors
+### Contributions
+1. Todd wrote a program to transform the output of the Standford Core NLP from JSON to CSV that could be imported by various databases.
+2. Micheal what is required to import data from Stanford CoreNLP into Neo4j.
 
-###Contributors
+## 2018 Contributions and Contributors
 
-###Contributions
-
-##2018 Contributions and Contributors
-
-###Contributors
+### Contributors
+* Todd Qualiano 
 * KerryAnn DeMeester
-* 
-###Contributions
+### Contributions
+1. Todd is reorganizing all of the myriad bits and pieces of code that have generated over the years.
+2. KerryAnn is working on getting the data extracted from Wikipedia into a graph database, Neo4j.
