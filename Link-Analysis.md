@@ -47,5 +47,6 @@ While XOWA server mode is running, launch a new terminal window and navigate to 
 
 Note: there is not default input file.  If you do not specify the input with the `--file` tag you will be prompted for the input file on the command line.  
 
-The program will produce an output file, which by default will be placed in the current directory and called search_results.txt.  You can specify the path of the output and name with the `--output` tag.  Additional tags can be found using the `--help` tag.
+The program will produce an output file, which by default will be placed in the current directory and called search_results.txt.  You can specify the path of the output and name with the `--output` tag followed by the argument.  By default our program will listen to localhost 8080; a user can change this with the `--http_server_port` tag as shown above with the `xowa_linux_64.jar`. Additional tags can be found using the `--help` tag.
 
+The output file of the `SixDegSearch.jar` will be used as the input file for the next program, the Element Scraper.
