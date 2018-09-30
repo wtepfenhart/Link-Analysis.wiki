@@ -3,6 +3,6 @@ This is a program that is attempting to extract new knowledge from a large suite
 
 There's a lot of knowledge buried in that story. If you don't use an umbrella in the rain, you will get wet. If you get wet, you will get sick. If you stay dry, you will remain healthy. If you use an umbrella in the rain, you will stay dry. Conclusion: On very cloudy mornings, take an umbrella to work. It seems simple, but the keys to this logical argument can be distributed across hundreds of pages. The trick is to find them, recognize what you've found, and then extract new knowledge from it.
 
-# [[Installation|Installation]]
+# [[Instructions|Instructions]]
 
 Once you've figured out what it is supposed to do and you're still convinced that you want to do it, then you can read the page on installing it. 
