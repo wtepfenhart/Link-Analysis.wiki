@@ -42,3 +42,4 @@ Note: there is not default input or output file names.  If you do not specify th
 By default our program will listen to localhost 8080; a user can change this with the `--http_server_port` tag as shown above with the `xowa_linux_64.jar`. Also, you can specify a different wiki to search, assuming that you have the Wiki downloaded through XOWA, with the `--wiki` tag.  Our program is currently only working for articles in English.
 
 The output file of the `SixDegSearch.jar` will be used as the input file for the next program, the Element Scraper.
+
