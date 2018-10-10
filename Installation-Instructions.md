@@ -35,11 +35,10 @@ XOWA can be launched in server mode in Mac and Windows environments as well, alt
 
 While XOWA server mode is running, launch a new terminal window and navigate to Research/Link-Analysis.  Create a new text file with a comma separated list of people, places, organizations, and events that you would like to retrieve Wikipedia articles for.  Save the file as input.txt and run the following command:
 
-`java -jar SixDegSearch/SixDegSearch.jar --file input.txt`
+`java -jar SixDegSearch/SixDeg_10_5_2018.jar --file input.txt`
 
 Note: there is not default input or output file names.  If you do not specify the input with the `--file` tag you will be prompted for the input file on the command line. Similarly, if you do not specify the output with the `--output` tag you will be prompted for the path of the output file.  If the path to the output file does not exist currently, one will be created.  We recommend calling this output file `search_results.txt`.
 
 By default our program will listen to localhost 8080; a user can change this with the `--http_server_port` tag as shown above with the `xowa_linux_64.jar`. Also, you can specify a different wiki to search, assuming that you have the Wiki downloaded through XOWA, with the `--wiki` tag.  Our program is currently only working for articles in English.
 
-The output file of the `SixDegSearch.jar` will be used as the input file for the next program, the Element Scraper.
-
+The output file of the Six Degree Search will be used as the input file for the next program, the Element Scraper.
