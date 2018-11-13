@@ -52,3 +52,45 @@ The Workspace folder features two major sub-directories: Workspace/Lists and Wor
 The Element Scraper will generate text paragraphs from the Wikipedia articles that were selected by the Six Degree Search and save them in the \<article\>/text_paragraphs folder per article.
 
 The next step is analyzing each of the text files by the CoreNLP.  We have a bash script written to easily examine each text file for every article in the Research/Workspace directory, and place the XML output in the corresponding \<article\>/xml_paragraphs folder.
+
+## Stanford CoreNLP Neo4j Pipeline
+
+### Prerequisites
+A possible link from Core NLP and the Neo4j graphing database can be established using the GraphAware framework. GraphAware provides runtime environments for deployment as well as several modules that enhance the Neo4j experience. The following [GraphAware products](https://products.graphaware.com/) are necessary to build the pipeline. These products are `.jar` files that will be used as plugins:
+
+**nlp**: `graphaware-nlp-3.4.9.52.15.jar`<br/>
+**nlp-standford-nlp**: `nlp-stanfordnlp-3.4.9.52.15.jar`<br/>
+**framework-server-community**: `graphaware-server-community-all-3.4.9.52.jar`<br/>
+
+You will also need the jar file obtained from the Core NLP site: https://stanfordnlp.github.io/CoreNLP/#download
+
+`stanford-english-corenlp-2018-10-05-models.jar`
+
+### Setting up the Graph Database
+Once you have downloaded Neo4j desktop, open the application and create a new project. Once you give the project a name select to create a new local graph and give it a name and a password and set the version number to **3.4.9**.
+
+Once the graph is created, we need to configure the settings to be compatible with the `.jar` files we previously downloaded. Select 'Manage' on the graph you just created and navigate to the 'Settings' tab. This is essentially the configuration file for your database. Add the following lines of code to the configuration file:
+
+`dbms.unmanaged_extension_classes=com.graphaware.server=/graphaware`<br/>
+`com.graphaware.runtime.enabled=true`<br/>
+`com.graphaware.module.NLP.1=com.graphaware.nlp.module.NLPBootstrapper`<br/>
+`dbms.security.procedures.whitelist=ga.nlp.*`<br/>
+
+Also, you will have to change the heap size as you increase the amount of nodes in the graph. Find the line in the configuration file that looks like:
+
+`dbms.memory.heap.max_size`
+
+I set mine to '3GB' for now.
+
+Next you have to put in the four previously mentioned `.jar` files into the plugins folder for your database. Under the project name, select the 'Open Folder' dropdown menu and select 'Plugins.' Copy the four `.jar` files and close the directory. Note: **Make sure you have read and write privileges on all files.**
+
+To run the graph, select the 'Run' button underneath your project name. Once your graph is running select the 'Open Browser' button to begin interaction with your database.
+
+### Establish the Pipeline using Cypher
+
+<under construction>
+
+
+
+
+
