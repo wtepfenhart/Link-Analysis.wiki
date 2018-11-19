@@ -53,7 +53,7 @@ The Element Scraper will generate text paragraphs from the Wikipedia articles th
 
 The next step is analyzing each of the text files by the CoreNLP.  We have a bash script written to easily examine each text file for every article in the Research/Workspace directory, and place the XML output in the corresponding \<article\>/xml_paragraphs folder.
 
-## Stanford CoreNLP Neo4j Pipeline
+## Stanford CoreNLP & Neo4j Setup
 
 ### Prerequisites
 A possible link from Core NLP and the Neo4j graphing database can be established using the GraphAware framework. GraphAware provides runtime environments for deployment as well as several modules that enhance the Neo4j experience. The following [GraphAware products](https://products.graphaware.com/) are necessary to build the pipeline. These products are `.jar` files that will be used as plugins:
@@ -86,11 +86,18 @@ Next you have to put in the four previously mentioned `.jar` files into the plug
 
 To run the graph, select the 'Run' button underneath your project name. Once your graph is running select the 'Open Browser' button to begin interaction with your database.
 
-### Establish the Pipeline using Cypher
+### Create Schema
 
-<under construction>
+A schema is not required for Neo4j databases, however, we will implement our own here. We will add some constraints in order to make sure the incoming data is without duplicates. Therefore, we will make constraints on the annotated text, tags, and sentences such that they are unique. This will assert that no duplicate "articles" will be uploaded into the database. Next, we will create an index on tags so that searching by tag (word in an article) will be more efficient. Below is the Cypher statement that creates this schema:
 
+`CREATE CONSTRAINT ON (n:AnnotatedText) ASSERT n.id IS UNIQUE;`<br/>
+`CREATE CONSTRAINT ON (n:Tag) ASSERT n.id IS UNIQUE;`<br/>
+`CREATE CONSTRAINT ON (n:Sentence) ASSERT n.id IS UNIQUE;`<br/>
+`CREATE INDEX ON :Tag(value);`
 
+### Documentation
 
-
-
+To a get a quick overview of the capabilities, enter the following Cypher command to view documentation:
+`CALL dbms.procedures() YIELD name, signature, description`<br/>
+`WHERE name =~ 'ga.nlp.*'`<br/>
+`RETURN name, signature, description ORDER BY name asc;`<br/>
