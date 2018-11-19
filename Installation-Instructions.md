@@ -90,7 +90,7 @@ To run the graph, select the 'Run' button underneath your project name. Once you
 
 A schema is not required for Neo4j databases, however, we will implement our own here. We will add some constraints in order to make sure the incoming data is without duplicates. Therefore, we will make constraints on the annotated text, tags, and sentences such that they are unique. This will assert that no duplicate "articles" will be uploaded into the database. Next, we will create an index on tags so that searching by tag (word in an article) will be more efficient. Below is the Cypher statement that creates this schema:
 
-`CREATE CONSTRAINT ON (n:AnnotatedText) ASSERT n.id IS UNIQUE;`<br/>
+<br/>`CREATE CONSTRAINT ON (n:AnnotatedText) ASSERT n.id IS UNIQUE;`<br/>
 `CREATE CONSTRAINT ON (n:Tag) ASSERT n.id IS UNIQUE;`<br/>
 `CREATE CONSTRAINT ON (n:Sentence) ASSERT n.id IS UNIQUE;`<br/>
 `CREATE INDEX ON :Tag(value);`
