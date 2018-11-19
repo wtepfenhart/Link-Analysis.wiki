@@ -9,3 +9,8 @@ What is documented here is how to use the programs to populate the database.
 
 ## [[Using the Data|Using the Data]]
 What is documented here is using the data to gain insight into what is going on in the world.
+
+## Neo4j & CoreNLP Pipeline
+
+<under construction>
+
