@@ -98,6 +98,6 @@ A schema is not required for Neo4j databases, however, we will implement our own
 ### Documentation
 
 To a get a quick overview of the capabilities, enter the following Cypher command to view documentation:
-`CALL dbms.procedures() YIELD name, signature, description`<br/>
+<br/>`CALL dbms.procedures() YIELD name, signature, description`<br/>
 `WHERE name =~ 'ga.nlp.*'`<br/>
 `RETURN name, signature, description ORDER BY name asc;`<br/>
